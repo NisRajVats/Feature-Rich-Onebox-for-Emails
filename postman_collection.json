@@ -1,0 +1,105 @@
+{
+    "info": {
+        "name": "Email Onebox API",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Get All Emails",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:3000/api/emails?limit=50&offset=0",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3000",
+                    "path": [
+                        "api",
+                        "emails"
+                    ],
+                    "query": [
+                        {
+                            "key": "limit",
+                            "value": "50"
+                        },
+                        {
+                            "key": "offset",
+                            "value": "0"
+                        },
+                        {
+                            "key": "account",
+                            "value": "",
+                            "disabled": true
+                        },
+                        {
+                            "key": "category",
+                            "value": "",
+                            "disabled": true
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Search Emails",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:3000/api/emails/search?q=meeting",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3000",
+                    "path": [
+                        "api",
+                        "emails",
+                        "search"
+                    ],
+                    "query": [
+                        {
+                            "key": "q",
+                            "value": "meeting"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Get Email By ID",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": "http://localhost:3000/api/emails/:emailId"
+            }
+        },
+        {
+            "name": "Categorize Email",
+            "request": {
+                "method": "POST",
+                "header": [],
+                "url": "http://localhost:3000/api/emails/:emailId/categorize"
+            }
+        },
+        {
+            "name": "Suggest Reply",
+            "request": {
+                "method": "POST",
+                "header": [],
+                "url": "http://localhost:3000/api/emails/:emailId/suggest-reply"
+            }
+        },
+        {
+            "name": "Get Sync Status",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": "http://localhost:3000/api/accounts/status"
+            }
+        }
+    ]
+}
